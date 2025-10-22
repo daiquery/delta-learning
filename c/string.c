@@ -38,13 +38,15 @@ int main(void){
 
     printf("S count: %d\n", count_s);
 
-
     char s1[] = "My string to copy!";
     char s2[50];
 
     strcpy(s2, s1);
 
     printf("s2: %s\n", s2);
+
+    int test = 12;
+    printf("test: %d\n", test);
 
     return 0;
 }
